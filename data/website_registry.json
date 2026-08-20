@@ -1,0 +1,86 @@
+{
+  "StrangerTalk": {
+    "url": "https://strangertalk.online",
+    "aliases": ["stranger talk", "strangertalk", "strangertalk online", "stranger talk online"]
+  },
+  "YouTube": {
+    "url": "https://www.youtube.com",
+    "aliases": ["youtube", "you tube", "yt", "youtube.com"]
+  },
+  "GitHub": {
+    "url": "https://github.com",
+    "aliases": ["github", "git hub", "git", "github.com"]
+  },
+  "ChatGPT": {
+    "url": "https://chatgpt.com",
+    "aliases": ["chatgpt", "chat gpt", "openai chat", "chatgpt.com", "chat gpt open ai"]
+  },
+  "Google": {
+    "url": "https://www.google.com",
+    "aliases": ["google", "google search", "google.com"]
+  },
+  "Wikipedia": {
+    "url": "https://www.wikipedia.org",
+    "aliases": ["wikipedia", "wiki", "wikipedia.org"]
+  },
+  "Amazon": {
+    "url": "https://www.amazon.in",
+    "aliases": ["amazon", "amazon shopping", "amazon.in", "amazon.com"]
+  },
+  "Spotify": {
+    "url": "https://open.spotify.com",
+    "aliases": ["spotify", "spotify web", "spotify player", "open.spotify.com"]
+  },
+  "Canva": {
+    "url": "https://www.canva.com",
+    "aliases": ["canva", "canva design", "canva.com"]
+  },
+  "Netflix": {
+    "url": "https://www.netflix.com",
+    "aliases": ["netflix", "netflix.com"]
+  },
+  "Reddit": {
+    "url": "https://www.reddit.com",
+    "aliases": ["reddit", "reddit.com"]
+  },
+  "LinkedIn": {
+    "url": "https://www.linkedin.com",
+    "aliases": ["linkedin", "linked in", "linkedin.com"]
+  },
+  "Twitter": {
+    "url": "https://x.com",
+    "aliases": ["twitter", "x", "x.com", "twitter.com"]
+  },
+  "Gmail": {
+    "url": "https://mail.google.com",
+    "aliases": ["gmail", "google mail", "mail.google.com"]
+  },
+  "Google Drive": {
+    "url": "https://drive.google.com",
+    "aliases": ["google drive", "drive", "gdrive", "drive.google.com"]
+  },
+  "Stack Overflow": {
+    "url": "https://stackoverflow.com",
+    "aliases": ["stack overflow", "stackoverflow", "stackoverflow.com"]
+  },
+  "Poki": {
+    "url": "https://poki.com",
+    "aliases": ["poki", "poki games", "poki.com", "online games poki"]
+  },
+  "CrazyGames": {
+    "url": "https://www.crazygames.com",
+    "aliases": ["crazygames", "crazy games", "crazygames.com"]
+  },
+  "LeetCode": {
+    "url": "https://leetcode.com",
+    "aliases": ["leetcode", "leet code", "leetcode.com"]
+  },
+  "HackerRank": {
+    "url": "https://www.hackerrank.com",
+    "aliases": ["hackerrank", "hacker rank", "hackerrank.com"]
+  },
+  "RGPV": {
+    "url": "https://www.rgpv.ac.in",
+    "aliases": ["rgpv", "rgpv portal", "rgpv.ac.in"]
+  }
+}

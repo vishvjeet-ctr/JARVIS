@@ -1,0 +1,261 @@
+:root {
+    /* Dynamic Theme Variables - Configurable via Python bridge */
+    --accent: #FF9100; /* Default Amber/Gold */
+    --accent-glow: rgba(255, 145, 0, 0.6);
+    --bg-color: #050508;
+    --text-primary: #FFFFFF;
+    --text-muted: rgba(255, 255, 255, 0.5);
+    --glass-bg: rgba(10, 10, 15, 0.6);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    user-select: none;
+}
+
+.hud-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    background: radial-gradient(circle at center, rgba(15,15,20,1) 0%, var(--bg-color) 100%);
+}
+
+/* TOP STATUS BAR */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+    z-index: 10;
+}
+
+.system-title {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: var(--accent);
+    text-shadow: 0 0 10px var(--accent-glow);
+}
+
+.system-subtitle {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-left: 10px;
+}
+
+.status-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--glass-bg);
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
+    animation: pulse 2s infinite;
+}
+
+.status-text {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* CENTRAL AI CORE */
+.core-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.core-layer {
+    position: absolute;
+    border-radius: 50%;
+    transform-origin: center center;
+}
+
+/* Core Visuals */
+.ring-outer {
+    width: 350px;
+    height: 350px;
+    border: 2px dashed rgba(255, 255, 255, 0.1);
+    border-top: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    animation: spin 30s linear infinite;
+    opacity: 0.7;
+}
+
+.ring-inner {
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-left: 3px solid var(--accent);
+    border-right: 3px solid var(--accent);
+    animation: spin-reverse 20s linear infinite;
+    opacity: 0.8;
+}
+
+.ring-tech {
+    width: 220px;
+    height: 220px;
+    border: 4px dotted rgba(255, 255, 255, 0.3);
+    animation: spin 40s linear infinite;
+}
+
+.energy-sphere {
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, #ffffff 0%, var(--accent) 40%, transparent 70%);
+    box-shadow: 0 0 40px var(--accent-glow), inset 0 0 20px #ffffff;
+    transition: all 0.2s ease-out;
+}
+
+.waveform-overlay {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 20px var(--accent-glow);
+    opacity: 0;
+    transform: scale(1);
+    transition: all 0.1s;
+}
+
+/* LOWER HUD */
+.lower-hud {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    z-index: 10;
+}
+
+.task-panel {
+    background: var(--glass-bg);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-left: 4px solid var(--accent);
+    padding: 15px 25px;
+    border-radius: 4px;
+    min-width: 300px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.task-title {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+}
+
+.task-desc {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.memory-panel {
+    width: min(600px, 92vw);
+    background: var(--glass-bg);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-top: 2px solid var(--accent);
+    border-radius: 4px;
+    padding: 10px 16px;
+    backdrop-filter: blur(10px);
+}
+
+.memory-panel ul {
+    margin: 7px 0 0;
+    padding-left: 17px;
+    max-height: 92px;
+    overflow: auto;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+.subtitles {
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+    max-width: 600px;
+    min-height: 24px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.input-row {
+    display: none;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+}
+
+input[type="text"] {
+    flex: 1;
+    background: var(--glass-bg);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 12px 20px;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+button {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 0 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background: var(--accent);
+    color: #000;
+    box-shadow: 0 0 15px var(--accent-glow);
+}
+
+/* ANIMATIONS */
+@keyframes spin { 100% { transform: rotate(360deg); } }
+@keyframes spin-reverse { 100% { transform: rotate(-360deg); } }
+@keyframes pulse {
+    0% { opacity: 0.5; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.1); }
+    100% { opacity: 0.5; transform: scale(0.9); }
+}
+
+/* DYNAMIC STATE CLASSES */
+.state-standby .energy-sphere { transform: scale(0.8); opacity: 0.6; }
+.state-listening .energy-sphere { transform: scale(1.1); box-shadow: 0 0 60px var(--accent-glow); }
+.state-thinking .ring-tech { border: 4px dashed var(--accent); animation: spin-reverse 5s linear infinite; }
+.state-searching .ring-outer { border-top: 4px solid var(--accent); animation: spin 2s linear infinite; }
+.state-speaking .energy-sphere { animation: pulse 0.5s infinite; }
+.state-executing .energy-sphere { transform: scale(1.2); }

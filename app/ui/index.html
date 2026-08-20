@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS Sci-Fi AI Core</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hud-container">
+        <!-- Top Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">
+                <span class="system-title">J.A.R.V.I.S.</span>
+                <span class="system-subtitle">AUTONOMOUS OS</span>
+            </div>
+            <div class="status-right">
+                <span class="status-dot" id="status-dot"></span>
+                <span class="status-text" id="status-text">STANDBY</span>
+            </div>
+        </div>
+
+        <!-- Central AI Core -->
+        <div class="core-container" id="ai-core">
+            <div class="core-layer particle-field"></div>
+            <div class="core-layer ring-outer"></div>
+            <div class="core-layer ring-inner"></div>
+            <div class="core-layer ring-tech"></div>
+            <div class="core-layer energy-sphere" id="energy-sphere"></div>
+            <div class="core-layer waveform-overlay" id="waveform"></div>
+        </div>
+
+        <!-- Task & Subtitle Panels -->
+        <div class="lower-hud">
+            <div class="task-panel" id="task-panel" style="display: none;">
+                <div class="task-title">CURRENT TASK</div>
+                <div class="task-desc" id="task-desc">Awaiting command...</div>
+            </div>
+            <section class="memory-panel" id="memory-panel" aria-label="Personal memory">
+                <div class="task-title">PERSONAL MEMORY · LOCAL</div>
+                <ul id="memory-events"><li>No recorded activity yet.</li></ul>
+            </section>
+            <div class="subtitles" id="subtitles">Listening for "Wake up JARVIS"...</div>
+            
+            <div class="input-row voice-only" id="voice-input-row" aria-hidden="true">
+                <input type="text" id="command-input" placeholder="Voice mode active" hidden />
+                <button id="send-btn" onclick="sendCommand()" hidden>EXECUTE</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
